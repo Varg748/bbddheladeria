@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="HELADERIA_BD" Class="DataClassesSPDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=HELADERIA_BD;Integrated Security=True;Encrypt=False" SettingsObjectName="SistemaHeladería_V4__Neciosup_A.Properties.Settings" SettingsPropertyName="HELADERIA_BDConnectionString" Provider="System.Data.SqlClient" />
+  <Function Name="dbo.SP_Autenticar" Method="SP_Autenticar">
+    <Parameter Name="pusuario" Type="System.String" DbType="VarChar(30)" />
+    <Parameter Name="ppassword" Type="System.String" DbType="VarChar(100)" />
+    <ElementType Name="SP_AutenticarResult">
+      <Column Name="id_usuario" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="apellido" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="nombre" Type="System.String" DbType="VarChar(75) NOT NULL" CanBeNull="false" />
+      <Column Name="usuario" Type="System.String" DbType="VarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="nivel" Type="System.String" DbType="VarChar(13) NOT NULL" CanBeNull="false" />
+      <Column Name="estado" Type="System.Char" DbType="Char(1) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_Estadistica_UsuariosPorEstado" Method="SP_Estadistica_UsuariosPorEstado">
+    <ElementType Name="SP_Estadistica_UsuariosPorEstadoResult">
+      <Column Name="Categoria" Type="System.String" DbType="VarChar(9) NOT NULL" CanBeNull="false" />
+      <Column Name="Cantidad" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_Estadistica_UsuariosPorNivel" Method="SP_Estadistica_UsuariosPorNivel">
+    <ElementType Name="SP_Estadistica_UsuariosPorNivelResult">
+      <Column Name="Categoria" Type="System.String" DbType="VarChar(13) NOT NULL" CanBeNull="false" />
+      <Column Name="Cantidad" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_TopHeladosMasVendidos" Method="SP_TopHeladosMasVendidos">
+    <ElementType Name="SP_TopHeladosMasVendidosResult">
+      <Column Name="Codigo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Helado" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Vendidos" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Ingresos" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="Porcentaje" Type="System.Decimal" DbType="Decimal(5,2)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_VentasPorMes" Method="SP_VentasPorMes">
+    <ElementType Name="SP_VentasPorMesResult">
+      <Column Name="Mes" Type="System.String" DbType="VarChar(7)" CanBeNull="true" />
+      <Column Name="NumeroMes" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TotalPedidos" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </ElementType>
+  </Function>
+</Database>

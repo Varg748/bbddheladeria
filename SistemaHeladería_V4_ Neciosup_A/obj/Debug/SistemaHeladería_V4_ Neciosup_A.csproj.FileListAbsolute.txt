@@ -1,0 +1,15 @@
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\bin\Debug\SistemaHeladería_V4_ Neciosup_A.exe.config
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\bin\Debug\SistemaHeladería_V4_ Neciosup_A.exe
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\bin\Debug\SistemaHeladería_V4_ Neciosup_A.pdb
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4_ Neciosup_A.csproj.AssemblyReference.cache
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4__Neciosup_A.Formularios.FrmCategorias.resources
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4__Neciosup_A.Formularios.MDIPrincipal.resources
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4__Neciosup_A.Properties.Resources.resources
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4_ Neciosup_A.csproj.GenerateResource.cache
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4_ Neciosup_A.csproj.CoreCompileInputs.cache
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4_ Neciosup_A.exe
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4_ Neciosup_A.pdb
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4__Neciosup_A.Formularios.FrmConsultaCategoria.resources
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4__Neciosup_A.Formularios.FrmUsuarioEstadistica.resources
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4__Neciosup_A.Formularios.FrmTopHelados.resources
+C:\Users\Mi Equipo\source\repos\SistemaHeladería_V4_ Neciosup_A\SistemaHeladería_V4_ Neciosup_A\obj\Debug\SistemaHeladería_V4__Neciosup_A.Formularios.FrmVentaporMes.resources
